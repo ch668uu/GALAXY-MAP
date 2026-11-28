@@ -1,0 +1,26 @@
+GALAXY MAP · 银河导航
+=====================
+
+安装包：GALAXY-MAP-debug.apk
+包名：com.galaxymap.app.debug
+版本：1.0.0-debug
+最低系统：Android 8.0（API 26）
+目标系统：Android 15（API 35）
+
+安装方式
+--------
+方式一：把 APK 发送到 Android 手机，点击安装。首次安装需允许“安装未知应用”。
+
+方式二：电脑已安装 adb 并连接手机：
+    adb install -r GALAXY-MAP-debug.apk
+
+卸载：
+    adb uninstall com.galaxymap.app.debug
+
+说明
+----
+- 这是 debug 签名包，可直接侧载安装；包名带 .debug，可与正式版共存。
+- 不需要网络权限，所有星图/事件/天气均为本地模拟数据。
+- 语音播报依赖手机已安装中文 TTS 引擎；无中文引擎时会静默降级，不影响导航。
+- 导航中的“时间压缩”是模拟加速：几分钟内体验完整星际航行。
+- 清除应用数据会同时清除收藏、历史、最近搜索与设置。

@@ -1,0 +1,42 @@
+# Android / Gradle local state
+*.iml
+.gradle/
+/local.properties
+local.properties
+/.idea/
+/.kotlin/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE / operating system
+.DS_Store
+Thumbs.db
+.vscode/
+.fleet/
+
+# Local test caches and tool output
+.cache/
+**/node_modules/
+/playwright-report/
+/test-results/
+*.log
+*.hprof
+hs_err_pid*
+
+# Credentials, signing material and private environment files
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+keystore.properties
+signing.properties
+secrets.properties
+credentials.properties
+id_rsa
+id_ed25519

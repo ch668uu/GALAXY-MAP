@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "id": "lane-sol-orion",
+      "name": "猎户主干线",
+      "fromId": "sol",
+      "toId": "orion-nebula",
+      "kind": "民用航道",
+      "traffic": "繁忙",
+      "color": "#5EE7FF"
+    },
+    {
+      "id": "lane-sol-sirius",
+      "name": "天狼星快线",
+      "fromId": "sol",
+      "toId": "sirius",
+      "kind": "曲速快线",
+      "traffic": "正常",
+      "color": "#8FD8FF"
+    },
+    {
+      "id": "lane-sol-pleiades",
+      "name": "昴宿贸易线",
+      "fromId": "sol",
+      "toId": "star-trade",
+      "kind": "贸易航道",
+      "traffic": "繁忙",
+      "color": "#FFD275"
+    },
+    {
+      "id": "lane-orion-betelgeuse",
+      "name": "参宿四观测支线",
+      "fromId": "orion-nebula",
+      "toId": "betelgeuse",
+      "kind": "观光航道",
+      "traffic": "正常",
+      "color": "#FF9FD6"
+    },
+    {
+      "id": "lane-andromeda-triangulum",
+      "name": "本星系群桥",
+      "fromId": "andromeda",
+      "toId": "triangulum",
+      "kind": "深空航道",
+      "traffic": "稀少",
+      "color": "#7D8CFF"
+    },
+    {
+      "id": "lane-sol-oort",
+      "name": "奥尔特补给线",
+      "fromId": "sol",
+      "toId": "oort-station",
+      "kind": "补给航道",
+      "traffic": "正常",
+      "color": "#94FFC9"
+    },
+    {
+      "id": "lane-freeport-orion",
+      "name": "自由港绕行线",
+      "fromId": "freeport",
+      "toId": "orion-nebula",
+      "kind": "自由航道",
+      "traffic": "拥堵",
+      "color": "#FFB86B"
+    },
+    {
+      "id": "lane-milkyway-andromeda",
+      "name": "本星系群跃迁链",
+      "fromId": "milky-way",
+      "toId": "andromeda",
+      "kind": "超空间链",
+      "traffic": "管制",
+      "color": "#C39BFF"
+    },
+    {
+      "id": "lane-sol-great-rift",
+      "name": "裂谷警戒线",
+      "fromId": "sol",
+      "toId": "great-rift",
+      "kind": "警戒航道",
+      "traffic": "封闭",
+      "color": "#FF6A88"
+    }
+  ]
+}

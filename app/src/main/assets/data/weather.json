@@ -1,0 +1,76 @@
+{
+  "reports": [
+    {
+      "id": "weather-sol",
+      "region": "太阳系近域",
+      "condition": "微弱恒星风",
+      "description": "太阳活动平稳，行星际航道能见度良好。地球轨道有轻度通信延迟。",
+      "temperatureK": 278,
+      "solarWind": "420 km/s",
+      "visibility": "98%",
+      "risk": 1,
+      "updated": "2 分钟前",
+      "accent": "#68E4FF"
+    },
+    {
+      "id": "weather-orion",
+      "region": "猎户座星云",
+      "condition": "等离子风暴",
+      "description": "风暴前锋已抵达星云外缘，建议所有飞船提升护盾并降低航速。",
+      "temperatureK": 9200,
+      "solarWind": "1860 km/s",
+      "visibility": "34%",
+      "risk": 4,
+      "updated": "刚刚",
+      "accent": "#FF6A88"
+    },
+    {
+      "id": "weather-andromeda",
+      "region": "仙女座星系",
+      "condition": "深空晴",
+      "description": "跨星系航道稳定，本星系群跃迁链排队时间约 14 分钟。",
+      "temperatureK": 18,
+      "solarWind": "42 km/s",
+      "visibility": "92%",
+      "risk": 2,
+      "updated": "6 分钟前",
+      "accent": "#B69CFF"
+    },
+    {
+      "id": "weather-sagittarius",
+      "region": "银心引力井",
+      "condition": "潮汐扰动",
+      "description": "黑洞吸积盘亮度上升，外围航道出现周期 40 秒的引力脉冲。",
+      "temperatureK": 140000,
+      "solarWind": "引力流",
+      "visibility": "61%",
+      "risk": 5,
+      "updated": "1 分钟前",
+      "accent": "#FF8A5C"
+    },
+    {
+      "id": "weather-pleiades",
+      "region": "昴宿贸易圈",
+      "condition": "繁忙但晴朗",
+      "description": "贸易航道流量较大，海关抽查概率提升。星际黄牛警告等级：中。",
+      "temperatureK": 12000,
+      "solarWind": "380 km/s",
+      "visibility": "88%",
+      "risk": 2,
+      "updated": "9 分钟前",
+      "accent": "#FFD275"
+    },
+    {
+      "id": "weather-unknown",
+      "region": "未知回廊",
+      "condition": "信号黑区",
+      "description": "无法获取可靠气象数据。最后一条自动信标高：“这里很安静。”",
+      "temperatureK": -270,
+      "solarWind": "未知",
+      "visibility": "0%",
+      "risk": 5,
+      "updated": "17 年前",
+      "accent": "#9276B8"
+    }
+  ]
+}

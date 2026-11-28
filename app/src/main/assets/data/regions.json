@@ -1,0 +1,84 @@
+{
+  "items": [
+    {
+      "id": "sol-safe-zone",
+      "name": "太阳系近域",
+      "kind": "SAFE",
+      "center": { "x": 1978, "y": 1974 },
+      "radius": 260,
+      "color": "#5BE8FF",
+      "description": "星际交通最繁忙的安全空域，全域有导航信标和救援值守。",
+      "showLabelFromZoom": 0.9
+    },
+    {
+      "id": "orion-arm-lane",
+      "name": "猎户臂主干道",
+      "kind": "LANE",
+      "center": { "x": 1860, "y": 1880 },
+      "radius": 430,
+      "color": "#70A8FF",
+      "description": "连接太阳系与猎户座星云的民用曲速航道，船流密集。",
+      "showLabelFromZoom": 0.55
+    },
+    {
+      "id": "pleiades-cluster",
+      "name": "昴宿贸易圈",
+      "kind": "SAFE",
+      "center": { "x": 2230, "y": 1850 },
+      "radius": 300,
+      "color": "#FFD275",
+      "description": "银河系内最活跃的自由贸易区域之一，关税规则复杂。",
+      "showLabelFromZoom": 0.45
+    },
+    {
+      "id": "unknown-corridor",
+      "name": "未知回廊",
+      "kind": "UNKNOWN",
+      "center": { "x": 820, "y": 1660 },
+      "radius": 560,
+      "color": "#8A7DFF",
+      "description": "导航星图存在大片空白，信号衰减严重，未经许可禁止进入。",
+      "showLabelFromZoom": 0.22
+    },
+    {
+      "id": "great-rift-danger",
+      "name": "大裂谷禁区",
+      "kind": "DANGER",
+      "center": { "x": 2780, "y": 1920 },
+      "radius": 350,
+      "color": "#FF5C77",
+      "description": "引力潮汐剧烈，多处航道已封闭。请勿在禁区附近关闭引擎。",
+      "showLabelFromZoom": 0.3
+    },
+    {
+      "id": "sagittarius-void",
+      "name": "银心引力井",
+      "kind": "DANGER",
+      "center": { "x": 2220, "y": 2210 },
+      "radius": 250,
+      "color": "#FF8A5C",
+      "description": "超大质量黑洞外围警戒区，潮汐力与时间膨胀持续增强。",
+      "showLabelFromZoom": 0.35
+    },
+    {
+      "id": "virgo-deep-field",
+      "name": "室女座深场",
+      "kind": "VOID",
+      "center": { "x": 1260, "y": 2780 },
+      "radius": 620,
+      "color": "#5267A8",
+      "description": "星系稀疏的深空观测区，适合远距离跃迁校准。",
+      "showLabelFromZoom": 0.18
+    },
+    {
+      "id": "silent-graveyard-zone",
+      "name": "寂静坟场",
+      "kind": "UNKNOWN",
+      "center": { "x": 3090, "y": 3050 },
+      "radius": 420,
+      "color": "#9276B8",
+      "description": "所有进入该区域的探测器都在同一秒失联，原因未知。",
+      "showLabelFromZoom": 0.2
+    }
+  ]
+}

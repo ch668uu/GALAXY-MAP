@@ -1,0 +1,75 @@
+{
+  "profiles": [
+    {
+      "id": "recommended",
+      "title": "推荐路线",
+      "mode": "WARP",
+      "badge": "智能推荐",
+      "distanceFactor": 1.0,
+      "speedLyPerMinute": 18.0,
+      "energyPerLy": 1.8,
+      "riskDelta": 0,
+      "color": "#68E4FF",
+      "description": "综合航道拥堵、能源效率与风险后生成的主干航线，适合大多数民用飞船。",
+      "highlights": ["实时避开高拥堵航道", "全程覆盖导航信标", "可切换自动驾驶"],
+      "anomalies": ["偶发微型陨石流", "航道信标延迟"],
+      "isRecommended": true
+    },
+    {
+      "id": "fastest",
+      "title": "最快路线",
+      "mode": "HYPERSPACE",
+      "badge": "抢先抵达",
+      "distanceFactor": 0.88,
+      "speedLyPerMinute": 38.0,
+      "energyPerLy": 3.4,
+      "riskDelta": 2,
+      "color": "#FFB86B",
+      "description": "借助高维折跃阵列缩短航程，适合紧急任务与赶时间的旅行者。",
+      "highlights": ["航程缩短 12%", "跃迁窗口优先", "预计最早抵达"],
+      "anomalies": ["高维噪声", "跃迁出口偏离", "能源峰值过载"]
+    },
+    {
+      "id": "safest",
+      "title": "最安全路线",
+      "mode": "SUBSPACE",
+      "badge": "风险最低",
+      "distanceFactor": 1.12,
+      "speedLyPerMinute": 9.0,
+      "energyPerLy": 2.0,
+      "riskDelta": -2,
+      "color": "#7EF0B2",
+      "description": "绕开黑洞、辐射区与不稳定虫洞，由星际救援网络全程护航。",
+      "highlights": ["避开全部高危险区", "救援舰 3 分钟内可达", "航线冗余度高"],
+      "anomalies": ["长途亚空间疲劳", "补给窗口较窄"]
+    },
+    {
+      "id": "economy",
+      "title": "最经济路线",
+      "mode": "LINER",
+      "badge": "节能优选",
+      "distanceFactor": 1.05,
+      "speedLyPerMinute": 6.5,
+      "energyPerLy": 0.8,
+      "riskDelta": 0,
+      "color": "#B69CFF",
+      "description": "搭乘星际客运班线，共享引擎能耗，适合预算敏感的长途旅行。",
+      "highlights": ["能耗降低约 20%", "含基础生命维持", "可托运轻型飞船"],
+      "anomalies": ["需等待班次", "中途停靠频繁"]
+    },
+    {
+      "id": "scenic",
+      "title": "观光路线",
+      "mode": "WORMHOLE",
+      "badge": "风景优先",
+      "distanceFactor": 1.3,
+      "speedLyPerMinute": 12.0,
+      "energyPerLy": 1.6,
+      "riskDelta": 1,
+      "color": "#FF8FD8",
+      "description": "沿星云外缘与双星系统飞行，并借道稳定虫洞进入观景航段，途经本星域最受欢迎的坐标。",
+      "highlights": ["虫洞观景光晕", "全息摄影推荐机位", "可预订观景舱"],
+      "anomalies": ["观景区临时限速", "虫洞出口偏移", "宇宙尘埃反光"]
+    }
+  ]
+}
